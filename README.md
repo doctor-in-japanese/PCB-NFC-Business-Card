@@ -4,6 +4,10 @@ For Advent Day 3, making my own NFC Business Card in KiCad!
 Isha's NFC Business Card! The purpose of this card is that with the NFC, it's able to open a digital contact profile on someone else's device with a tap. The card itself already has some information on me, but the NFC is able to bring them more information to see who I am.
 
 BOM:
+- 47 Ohm Resistor:$0.0028
+- 22OnF capcitor: $0.0150
+- NFC Antenna 25x48mm: $1.0916
+- 2V LED (C2296): $0.0298
 
 3D RENDER:
 https://cdn.hackclub.com/01a2b634-2d5e-7a68-b5fc-868408aed13f/Screenshot%202026-12-26%20221437.png
